@@ -1,0 +1,3886 @@
+{
+  "store": {
+    "freeShippingThreshold": 2500,
+    "returnWindowDays": 30
+  },
+  "catalog": {
+    "departments": {
+      "men": {
+        "title": "Men",
+        "intro": "Cotton shirts, easy layers and everyday essentials.",
+        "categories": [
+          {
+            "label": "Shirts",
+            "slug": "shirts"
+          },
+          {
+            "label": "T-shirts",
+            "slug": "t-shirts"
+          },
+          {
+            "label": "Polos",
+            "slug": "polos"
+          },
+          {
+            "label": "Overshirts",
+            "slug": "overshirts"
+          },
+          {
+            "label": "Bottoms",
+            "slug": "bottoms"
+          },
+          {
+            "label": "Shorts",
+            "slug": "shorts"
+          },
+          {
+            "label": "Caps",
+            "slug": "caps"
+          }
+        ],
+        "hero": {
+          "image": "photo-1523398002811-999ca8dec234",
+          "kicker": "THE MEN’S EDIT",
+          "tagline": "Made for every day."
+        }
+      },
+      "women": {
+        "title": "Women",
+        "intro": "Relaxed shapes, soft fabrics and considered colour.",
+        "categories": [
+          {
+            "label": "Shirts",
+            "slug": "shirts"
+          },
+          {
+            "label": "T-shirts",
+            "slug": "t-shirts"
+          },
+          {
+            "label": "Tops",
+            "slug": "tops"
+          },
+          {
+            "label": "Dresses",
+            "slug": "dresses"
+          },
+          {
+            "label": "Shorts",
+            "slug": "shorts"
+          },
+          {
+            "label": "Co-ords",
+            "slug": "co-ords"
+          },
+          {
+            "label": "Bags",
+            "slug": "bags"
+          }
+        ],
+        "hero": {
+          "image": "photo-1645389430952-b66df6175236",
+          "kicker": "THE WOMEN’S EDIT",
+          "tagline": "Good days, good clothes."
+        }
+      },
+      "new-in": {
+        "title": "New In",
+        "intro": "The latest pieces, recently added to the collection.",
+        "categories": [
+          {
+            "label": "Shirts",
+            "slug": "shirts"
+          },
+          {
+            "label": "T-shirts",
+            "slug": "t-shirts"
+          },
+          {
+            "label": "Polos",
+            "slug": "polos"
+          },
+          {
+            "label": "Tops",
+            "slug": "tops"
+          },
+          {
+            "label": "Accessories",
+            "slug": "accessories"
+          }
+        ],
+        "hero": null
+      },
+      "deals": {
+        "title": "Deals",
+        "intro": "Selected pieces from the collection, at considered prices.",
+        "categories": [
+          {
+            "label": "Shirts",
+            "slug": "shirts"
+          },
+          {
+            "label": "T-shirts",
+            "slug": "t-shirts"
+          },
+          {
+            "label": "Polos",
+            "slug": "polos"
+          },
+          {
+            "label": "Tops",
+            "slug": "tops"
+          },
+          {
+            "label": "Bottoms",
+            "slug": "bottoms"
+          },
+          {
+            "label": "Accessories",
+            "slug": "accessories"
+          }
+        ],
+        "hero": null
+      },
+      "accessories": {
+        "title": "Accessories",
+        "intro": "Useful extras, made to go with the everyday wardrobe.",
+        "categories": [
+          {
+            "label": "Bags",
+            "slug": "bags"
+          },
+          {
+            "label": "Caps",
+            "slug": "caps"
+          },
+          {
+            "label": "Socks",
+            "slug": "socks"
+          }
+        ],
+        "hero": {
+          "image": "photo-1483985988355-763728e1935b",
+          "kicker": "THE FINISHING TOUCH",
+          "tagline": "The details make the look."
+        }
+      }
+    },
+    "categoryImages": {
+      "shirts": [
+        "photo-1596755094514-f87e34085b2c",
+        "photo-1603252109303-2751441dd157",
+        "photo-1602810318383-e386cc2a3ccf",
+        "photo-1598554747436-c9293d6a588f",
+        "photo-1603252109303-2751441dd157"
+      ],
+      "t-shirts": [
+        "photo-1521572163474-6864f9cf17ab",
+        "photo-1503342217505-b0a15ec3261c",
+        "photo-1618354691373-d851c5c3a990"
+      ],
+      "polos": [
+        "photo-1618354691373-d851c5c3a990",
+        "photo-1521572163474-6864f9cf17ab"
+      ],
+      "overshirts": [
+        "photo-1603252109303-2751441dd157",
+        "photo-1602810318383-e386cc2a3ccf"
+      ],
+      "bottoms": [
+        "photo-1512436991641-6745cdb1723f",
+        "photo-1517438476312-10d79c077509"
+      ],
+      "shorts": [
+        "photo-1517438476312-10d79c077509",
+        "photo-1512436991641-6745cdb1723f"
+      ],
+      "caps": [
+        "photo-1588850561407-ed78c282e89b"
+      ],
+      "tops": [
+        "photo-1603252109303-2751441dd157",
+        "photo-1596755094514-f87e34085b2c",
+        "photo-1521572163474-6864f9cf17ab"
+      ],
+      "dresses": [
+        "photo-1603252109303-2751441dd157",
+        "photo-1604176424472-9d6d04a6e6d6"
+      ],
+      "co-ords": [
+        "photo-1603252109303-2751441dd157",
+        "photo-1602810318383-e386cc2a3ccf"
+      ],
+      "bags": [
+        "photo-1544816155-12df9643f363"
+      ],
+      "socks": [
+        "photo-1586350977771-b3b0abd50c82"
+      ]
+    },
+    "products": [
+      {
+        "slug": "weekend-trouser",
+        "name": "Weekend Wide-Leg Trouser",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Stone",
+        "price": 1790,
+        "image": "photo-1517438476312-10d79c077509",
+        "tag": "EASY EVERYDAY",
+        "description": "A relaxed everyday trouser with room to move.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "sunday-oxford",
+        "name": "The Sunday Oxford",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Butter check",
+        "price": 1890,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "gallery": [
+          "photo-1596755094514-f87e34085b2c",
+          "photo-1596755094514-f87e34085b2c",
+          "photo-1603252109303-2751441dd157",
+          "photo-1596755094514-f87e34085b2c"
+        ],
+        "tag": "BESTSELLER",
+        "description": "A soft, easy Oxford for slow mornings and plans that turn into all-day things.",
+        "fabric": "100% cotton Oxford"
+      },
+      {
+        "slug": "coastal-linen",
+        "name": "Coastal Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Sea salt",
+        "price": 2290,
+        "image": "photo-1603252109303-2751441dd157",
+        "gallery": [
+          "photo-1603252109303-2751441dd157",
+          "photo-1596755094514-f87e34085b2c",
+          "photo-1603252109303-2751441dd157",
+          "photo-1596755094514-f87e34085b2c"
+        ],
+        "tag": "JUST DROPPED",
+        "description": "Airy cotton that looks even better after a little living in.",
+        "fabric": "Cotton poplin"
+      },
+      {
+        "slug": "after-hours",
+        "name": "After Hours Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Midnight blue",
+        "price": 2090,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A relaxed camp collar for dinner plans, dance floors and everything after.",
+        "fabric": "Cotton poplin"
+      },
+      {
+        "slug": "everyday-stripe",
+        "name": "The Everyday Stripe",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Sand stripe",
+        "price": 1990,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "tag": "STAFF PICK",
+        "description": "A little stripe, a lot of outfit potential. Your reliable plus-one.",
+        "fabric": "Organic cotton"
+      },
+      {
+        "slug": "weekend-club",
+        "name": "Weekend Club Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Tomato red",
+        "price": 1990,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "tag": "LOW STOCK",
+        "description": "A happy colour for doing absolutely anything in.",
+        "fabric": "Cotton voile"
+      },
+      {
+        "slug": "soft-launch-tee",
+        "name": "Soft Launch Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Vintage cream",
+        "price": 990,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "gallery": [
+          "photo-1521572163474-6864f9cf17ab",
+          "photo-1503342217505-b0a15ec3261c",
+          "photo-1596755094514-f87e34085b2c",
+          "photo-1603252109303-2751441dd157"
+        ],
+        "tag": "NEW",
+        "description": "The tee you borrow from yourself. Soft, roomy and made for repeat wear.",
+        "fabric": "240 GSM cotton jersey"
+      },
+      {
+        "slug": "good-energy-tee",
+        "name": "Good Energy Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Moss green",
+        "price": 1090,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "description": "A little colour. A lot of comfort. Good energy included.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "linen-afterglow",
+        "name": "Afterglow Shirt",
+        "category": "tops",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sunset pink",
+        "price": 2490,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "tag": "SUMMER FAVE",
+        "description": "Lightweight and colourful. Throw it on and go somewhere.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "blue-hour",
+        "name": "Blue Hour Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Washed blue",
+        "price": 1990,
+        "image": "photo-1598554747436-c9293d6a588f",
+        "description": "Soft washed colour, easy shape, endlessly wearable.",
+        "fabric": "Brushed cotton"
+      },
+      {
+        "slug": "linen-daydream",
+        "name": "Daydream Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Oat milk",
+        "price": 1790,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "The breezy, no-brainer top you will pack first.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "city-polo",
+        "name": "City Break Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Cobalt blue",
+        "price": 1590,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A sporty collar with an off-duty point of view.",
+        "fabric": "Cotton pique"
+      },
+      {
+        "slug": "bold-move-top",
+        "name": "Bold Move Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Cherry red",
+        "price": 1490,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "description": "An easy shape in a colour that does the talking.",
+        "fabric": "Organic cotton"
+      },
+      {
+        "slug": "weekender-overshirt",
+        "name": "The Weekender Overshirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Olive",
+        "price": 2690,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST DROPPED",
+        "description": "Layer it over a tee when the plan runs late.",
+        "fabric": "Heavy cotton twill"
+      },
+      {
+        "slug": "day-out-dress",
+        "name": "Day Out Shirt Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Sky blue",
+        "price": 2890,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "One piece. Whole outfit. Out the door.",
+        "fabric": "Cotton poplin"
+      },
+      {
+        "slug": "easy-day-coord",
+        "name": "Easy Day Co-ord Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Sage green",
+        "price": 2490,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST DROPPED",
+        "description": "A matching shirt and trouser set for easy mornings and long weekends.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "everyday-chino",
+        "name": "Everyday Chino",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Straight",
+        "color": "Olive",
+        "price": 1890,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "An easy straight leg for all-day plans.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "everyday-tote",
+        "name": "Everyday Tote",
+        "category": "bags",
+        "department": "women",
+        "fit": "One size",
+        "color": "Natural canvas",
+        "price": 790,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "GOOD EXTRA",
+        "description": "A roomy tote for carrying all the important bits.",
+        "fabric": "Cotton canvas"
+      },
+      {
+        "slug": "weekend-cap",
+        "name": "Weekend Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "One size",
+        "color": "Washed black",
+        "price": 690,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A low-key cap for sunny plans.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "off-duty-tee",
+        "name": "Off Duty Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Washed charcoal",
+        "price": 1190,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "A relaxed cotton tee for repeat wear and unplanned weekends.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "campus-club-tee",
+        "name": "Campus Club Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "tag": "NEW",
+        "description": "An easy boxy tee with a little extra room through the shoulders.",
+        "fabric": "Heavy cotton jersey"
+      },
+      {
+        "slug": "sunday-polo",
+        "name": "Sunday Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Cream and navy",
+        "price": 1690,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "tag": "JUST IN",
+        "description": "A soft-knit polo for the days that call for an easy upgrade.",
+        "fabric": "Cotton pique"
+      },
+      {
+        "slug": "utility-layer-shirt",
+        "name": "Utility Layer Shirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Dusty olive",
+        "price": 2490,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A light overshirt with a roomy shape for simple layering.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "weekend-camp-short",
+        "name": "Weekend Camp Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Sandstone",
+        "price": 1490,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "An easy pull-on short for warm days and slow plans.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "daily-cotton-short",
+        "name": "Daily Cotton Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Straight",
+        "color": "Midnight",
+        "price": 1590,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A clean everyday short with a comfortable straight fit.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "field-cap",
+        "name": "Field Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "One size",
+        "color": "Olive green",
+        "price": 790,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A simple cotton cap for sunny afternoons out.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "weekend-tee-women",
+        "name": "Weekend Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Soft lilac",
+        "price": 990,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "A soft, relaxed tee for everyday outfits.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "everyday-tee-women",
+        "name": "Everyday Boxy Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Poppy red",
+        "price": 1090,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "tag": "NEW COLOUR",
+        "description": "A roomy tee with an easy shape and a little pop of colour.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "easy-day-short-women",
+        "name": "Easy Day Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Natural",
+        "price": 1390,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "A comfortable warm-weather short with a soft elastic waist.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "weekend-short-women",
+        "name": "Weekend Pull-on Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "An easy pull-on pair for day trips and unhurried mornings.",
+        "fabric": "Cotton poplin"
+      },
+      {
+        "slug": "mini-weekender-bag",
+        "name": "Mini Weekender Bag",
+        "category": "bags",
+        "department": "women",
+        "fit": "One size",
+        "color": "Cocoa canvas",
+        "price": 1090,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A compact everyday bag with room for the essentials.",
+        "fabric": "Cotton canvas"
+      },
+      {
+        "slug": "men-shirts-5",
+        "name": "The Camp Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-shirts-6",
+        "name": "Sunday Cotton Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-shirts-7",
+        "name": "Clean Cut Oxford",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-shirts-8",
+        "name": "The Daily Button-Down",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-shirts-9",
+        "name": "Soft Chambray Shirt",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1598554747436-c9293d6a588f",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-shirts-10",
+        "name": "The Relaxed Poplin",
+        "category": "shirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-t-shirts-4",
+        "name": "Easy Boxy Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-5",
+        "name": "Colour Study Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-6",
+        "name": "The Soft Jersey Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-7",
+        "name": "Classic Pocket Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-8",
+        "name": "The Heavyweight Crew",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-9",
+        "name": "Easy Day Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-t-shirts-10",
+        "name": "The Washed Cotton Tee",
+        "category": "t-shirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "men-polos-3",
+        "name": "Weekend Collar Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-4",
+        "name": "Easy Cotton Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-5",
+        "name": "The Club Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-6",
+        "name": "Soft Stripe Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-7",
+        "name": "The Relaxed Pique",
+        "category": "polos",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-8",
+        "name": "Classic Collar Tee",
+        "category": "polos",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-9",
+        "name": "The Soft Knit Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-polos-10",
+        "name": "Daily Cotton Polo",
+        "category": "polos",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-3",
+        "name": "The Cotton Layer",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-4",
+        "name": "Everyday Twill Overshirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-5",
+        "name": "Soft Structure Shirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-6",
+        "name": "The Field Overshirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-7",
+        "name": "The Light Shacket",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-8",
+        "name": "Easy Button Layer",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-9",
+        "name": "The Daily Twill Shirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-overshirts-10",
+        "name": "Weekend Layer Shirt",
+        "category": "overshirts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-bottoms-3",
+        "name": "Weekend Relaxed Pant",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-4",
+        "name": "The Soft Twill Trouser",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1517438476312-10d79c077509",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-5",
+        "name": "Daily Drawstring Pant",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-6",
+        "name": "Classic Cotton Pant",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-7",
+        "name": "The Straight Chino",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-8",
+        "name": "Relaxed Pleat Trouser",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-9",
+        "name": "Easy Cotton Pant",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-bottoms-10",
+        "name": "The Daily Trouser",
+        "category": "bottoms",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1517438476312-10d79c077509",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-3",
+        "name": "Everyday Camp Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-4",
+        "name": "The Relaxed Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-5",
+        "name": "Soft Twill Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-6",
+        "name": "Daily Cotton Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-7",
+        "name": "The Easy Drawstring",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1517438476312-10d79c077509",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-8",
+        "name": "Classic Day Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-9",
+        "name": "The Soft Cotton Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-shorts-10",
+        "name": "Weekend Walk Short",
+        "category": "shorts",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "men-caps-3",
+        "name": "Easy Canvas Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-4",
+        "name": "Soft Twill Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-5",
+        "name": "The Field Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-6",
+        "name": "Washed Cotton Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-7",
+        "name": "The Five-Panel Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-8",
+        "name": "Daily Baseball Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-9",
+        "name": "The Cotton Visor",
+        "category": "caps",
+        "department": "men",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "men-caps-10",
+        "name": "Easy Weekend Cap",
+        "category": "caps",
+        "department": "men",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-3",
+        "name": "Soft Collar Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-4",
+        "name": "Weekend Check Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1598554747436-c9293d6a588f",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-5",
+        "name": "The Camp Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-6",
+        "name": "Sunday Cotton Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-7",
+        "name": "Clean Cut Oxford",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-8",
+        "name": "The Daily Button-Down",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-9",
+        "name": "Soft Chambray Shirt",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1598554747436-c9293d6a588f",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shirts-10",
+        "name": "The Relaxed Poplin",
+        "category": "shirts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-t-shirts-4",
+        "name": "Easy Boxy Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-5",
+        "name": "Colour Study Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-6",
+        "name": "The Soft Jersey Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-7",
+        "name": "Classic Pocket Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-8",
+        "name": "The Heavyweight Crew",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1503342217505-b0a15ec3261c",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-9",
+        "name": "Easy Day Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1618354691373-d851c5c3a990",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-t-shirts-10",
+        "name": "The Washed Cotton Tee",
+        "category": "t-shirts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton jersey"
+      },
+      {
+        "slug": "women-tops-4",
+        "name": "The Weekend Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-5",
+        "name": "Relaxed Stripe Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-6",
+        "name": "Daily Cotton Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-7",
+        "name": "The Easy Sleeveless",
+        "category": "tops",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-8",
+        "name": "Soft Collar Top",
+        "category": "tops",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1596755094514-f87e34085b2c",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-9",
+        "name": "The Cotton Tank",
+        "category": "tops",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-tops-10",
+        "name": "The Relaxed Popover",
+        "category": "tops",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-2",
+        "name": "The Weekend Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-3",
+        "name": "Everyday Cotton Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-4",
+        "name": "Soft Poplin Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-5",
+        "name": "Relaxed Day Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-6",
+        "name": "The Sunday Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-7",
+        "name": "The Button-Front Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-8",
+        "name": "Easy Day Shirt Dress",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-9",
+        "name": "Soft Cotton Midi",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-dresses-10",
+        "name": "The Weekend Midi",
+        "category": "dresses",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1604176424472-9d6d04a6e6d6",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-shorts-3",
+        "name": "Everyday Camp Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-4",
+        "name": "The Relaxed Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-5",
+        "name": "Soft Twill Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-6",
+        "name": "Daily Cotton Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-7",
+        "name": "The Easy Drawstring",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1517438476312-10d79c077509",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-8",
+        "name": "Classic Day Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-9",
+        "name": "The Soft Cotton Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1517438476312-10d79c077509",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-shorts-10",
+        "name": "Weekend Walk Short",
+        "category": "shorts",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1512436991641-6745cdb1723f",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton twill"
+      },
+      {
+        "slug": "women-co-ords-2",
+        "name": "Weekend Cotton Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-3",
+        "name": "The Soft Shirt Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-4",
+        "name": "Everyday Two-Piece",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-5",
+        "name": "Relaxed Poplin Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-6",
+        "name": "The Sunday Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-7",
+        "name": "The Easy Cotton Pair",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1603252109303-2751441dd157",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-8",
+        "name": "Soft Stripe Co-ord",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-9",
+        "name": "The Weekend Shirt Set",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1603252109303-2751441dd157",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-co-ords-10",
+        "name": "Daily Poplin Pair",
+        "category": "co-ords",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1602810318383-e386cc2a3ccf",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-3",
+        "name": "Weekend Utility Tote",
+        "category": "bags",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-4",
+        "name": "Easy Day Bag",
+        "category": "bags",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-5",
+        "name": "Soft Canvas Shopper",
+        "category": "bags",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-6",
+        "name": "The Daily Tote",
+        "category": "bags",
+        "department": "women",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-7",
+        "name": "The Zip-Top Shopper",
+        "category": "bags",
+        "department": "women",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-8",
+        "name": "The Small Canvas Carryall",
+        "category": "bags",
+        "department": "women",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-9",
+        "name": "Easy Weekender Tote",
+        "category": "bags",
+        "department": "women",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "women-bags-10",
+        "name": "The Market Bag",
+        "category": "bags",
+        "department": "women",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-1",
+        "name": "Everyday Canvas Tote",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-2",
+        "name": "The Mini Carryall",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-3",
+        "name": "Weekend Utility Tote",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-4",
+        "name": "Easy Day Bag",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-5",
+        "name": "Soft Canvas Shopper",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-6",
+        "name": "The Daily Tote",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-7",
+        "name": "The Zip-Top Shopper",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-8",
+        "name": "The Small Canvas Carryall",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-9",
+        "name": "Easy Weekender Tote",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1544816155-12df9643f363",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-bags-10",
+        "name": "The Market Bag",
+        "category": "bags",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1544816155-12df9643f363",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-1",
+        "name": "Everyday Cotton Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-2",
+        "name": "The Weekend Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-3",
+        "name": "Easy Canvas Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-4",
+        "name": "Soft Twill Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-5",
+        "name": "The Field Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-6",
+        "name": "Washed Cotton Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-7",
+        "name": "The Five-Panel Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-8",
+        "name": "Daily Baseball Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-9",
+        "name": "The Cotton Visor",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-caps-10",
+        "name": "Easy Weekend Cap",
+        "category": "caps",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1588850561407-ed78c282e89b",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-1",
+        "name": "Everyday Crew Socks",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-2",
+        "name": "The Colour Pair",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-3",
+        "name": "Soft Cotton Socks",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-4",
+        "name": "Weekend Sport Socks",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-5",
+        "name": "Daily Ribbed Socks",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Sand",
+        "price": 1990,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "Lightweight, comfortable and simple to style with the pieces you own.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-6",
+        "name": "The Easy Two-Pack",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Easy",
+        "color": "Midnight",
+        "price": 1790,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "A familiar favourite with thoughtful details and room to move.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-7",
+        "name": "The Everyday Ankle Sock",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Relaxed",
+        "color": "Ecru",
+        "price": 1290,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "tag": "JUST IN",
+        "description": "Soft cotton and an easy shape, made for long days and repeat wear.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-8",
+        "name": "Soft Stripe Crew",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Classic",
+        "color": "Washed blue",
+        "price": 1490,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "Clean lines and a relaxed fit make this an easy everyday choice.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-9",
+        "name": "The Cotton Quarter Sock",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Boxy",
+        "color": "Olive",
+        "price": 1690,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "description": "A breathable fabric with a comfortable drape, ready to wear on repeat.",
+        "fabric": "Cotton blend"
+      },
+      {
+        "slug": "accessories-socks-10",
+        "name": "The Ribbed Pair",
+        "category": "socks",
+        "department": "accessories",
+        "fit": "Oversized",
+        "color": "Soft lilac",
+        "price": 1890,
+        "image": "photo-1586350977771-b3b0abd50c82",
+        "tag": "JUST IN",
+        "description": "A considered wardrobe staple that moves easily from weekday to weekend.",
+        "fabric": "Cotton blend"
+      }
+    ],
+    "recommendationFilters": [
+      {
+        "label": "New in",
+        "key": "new-in"
+      },
+      {
+        "label": "Deals",
+        "key": "deals"
+      },
+      {
+        "label": "Shirts",
+        "key": "shirts"
+      },
+      {
+        "label": "T-shirts",
+        "key": "t-shirts"
+      },
+      {
+        "label": "Polos",
+        "key": "polos"
+      },
+      {
+        "label": "Accessories",
+        "key": "accessories"
+      }
+    ],
+    "sortOptions": [
+      {
+        "value": "featured",
+        "label": "Featured"
+      },
+      {
+        "value": "new",
+        "label": "Just dropped"
+      },
+      {
+        "value": "price-low",
+        "label": "Price: low to high"
+      },
+      {
+        "value": "price-high",
+        "label": "Price: high to low"
+      }
+    ],
+    "priceRanges": [
+      {
+        "value": "under-1000",
+        "label": "Under ₹1,000",
+        "min": null,
+        "max": 999
+      },
+      {
+        "value": "1000-2000",
+        "label": "₹1,000 to ₹2,000",
+        "min": 1000,
+        "max": 2000
+      },
+      {
+        "value": "over-2000",
+        "label": "Over ₹2,000",
+        "min": 2001,
+        "max": null
+      }
+    ]
+  },
+  "product": {
+    "galleryColors": [
+      {
+        "name": "Vintage cream",
+        "color": "#eee9df"
+      },
+      {
+        "name": "Moss green",
+        "color": "#71806a"
+      },
+      {
+        "name": "Cobalt blue",
+        "color": "#416b9a"
+      },
+      {
+        "name": "Tomato red",
+        "color": "#d35f4e"
+      },
+      {
+        "name": "Butter check",
+        "color": "#d2c08f"
+      },
+      {
+        "name": "Sea salt",
+        "color": "#e8e5dc"
+      },
+      {
+        "name": "Sand stripe",
+        "color": "#c9b08b"
+      },
+      {
+        "name": "Washed blue",
+        "color": "#718da4"
+      }
+    ],
+    "reviewSummary": {
+      "average": 4.8,
+      "ratings": 248,
+      "recommendPercent": 96
+    },
+    "ratingCounts": [
+      {
+        "stars": 5,
+        "count": 214
+      },
+      {
+        "stars": 4,
+        "count": 24
+      },
+      {
+        "stars": 3,
+        "count": 6
+      },
+      {
+        "stars": 2,
+        "count": 3
+      },
+      {
+        "stars": 1,
+        "count": 1
+      }
+    ],
+    "customerPhotos": [
+      {
+        "image": "photo-1598033129183-c4f50c736f10",
+        "name": "Mira"
+      },
+      {
+        "image": "photo-1603252109303-2751441dd157",
+        "name": "Aditi"
+      },
+      {
+        "image": "photo-1521572163474-6864f9cf17ab",
+        "name": "Nisha"
+      },
+      {
+        "image": "photo-1596755094514-f87e34085b2c",
+        "name": "Rhea"
+      }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Mira Shah",
+        "date": "18 Dec 2026",
+        "rating": 5,
+        "title": "New go-to fit",
+        "body": "The fabric feels great and the relaxed fit is exactly what I wanted. Wore it from brunch through the evening and it still looked fresh.",
+        "fit": "Just right",
+        "colour": "Butter check",
+        "helpful": 28,
+        "photo": "photo-1598033129183-c4f50c736f10"
+      },
+      {
+        "id": 2,
+        "name": "Aditi Sen",
+        "date": "16 Dec 2026",
+        "rating": 5,
+        "title": "So easy to style",
+        "body": "Lovely quality for the price. I sized up for a roomier look and it works perfectly with jeans or tucked into a skirt.",
+        "fit": "Relaxed",
+        "colour": "Sea salt",
+        "helpful": 19,
+        "photo": "photo-1603252109303-2751441dd157"
+      },
+      {
+        "id": 3,
+        "name": "Karan Gill",
+        "date": "14 Dec 2026",
+        "rating": 4,
+        "title": "A really good everyday shirt",
+        "body": "Soft, comfortable and the colour looks just like the pictures. I would love a few more colours in this fit.",
+        "fit": "Just right",
+        "colour": "Washed blue",
+        "helpful": 12
+      },
+      {
+        "id": 4,
+        "name": "Nisha Iyer",
+        "date": "12 Dec 2026",
+        "rating": 5,
+        "title": "Worth adding to your rotation",
+        "body": "The stitching is neat and the material has a nice weight to it. It arrived quickly and was ready to wear straight out of the package.",
+        "fit": "Relaxed",
+        "colour": "Vintage cream",
+        "helpful": 16,
+        "photo": "photo-1521572163474-6864f9cf17ab"
+      },
+      {
+        "id": 5,
+        "name": "Dev Malhotra",
+        "date": "10 Dec 2026",
+        "rating": 5,
+        "title": "Fits exactly how I hoped",
+        "body": "Easy to move around in without looking oversized. The fabric stays comfortable even on a warm day.",
+        "fit": "Just right",
+        "colour": "Moss green",
+        "helpful": 11
+      },
+      {
+        "id": 6,
+        "name": "Rhea Kapoor",
+        "date": "08 Dec 2026",
+        "rating": 4,
+        "title": "Great colour and feel",
+        "body": "The colour is even nicer in person. I usually sit between sizes and the smaller one worked well for me.",
+        "fit": "Slightly roomy",
+        "colour": "Sunset pink",
+        "helpful": 9,
+        "photo": "photo-1596755094514-f87e34085b2c"
+      },
+      {
+        "id": 7,
+        "name": "Tara Nair",
+        "date": "05 Dec 2026",
+        "rating": 5,
+        "title": "Comfy from the first wear",
+        "body": "No scratchy seams and no stiff collar. It has become the shirt I reach for when I do not want to overthink an outfit.",
+        "fit": "Just right",
+        "colour": "Oat milk",
+        "helpful": 14
+      },
+      {
+        "id": 8,
+        "name": "Kabir Rao",
+        "date": "02 Dec 2026",
+        "rating": 5,
+        "title": "Looks good, feels better",
+        "body": "Bought it for a trip and wore it three times in one week. It packs well and the fabric is easy to care for.",
+        "fit": "Relaxed",
+        "colour": "Midnight blue",
+        "helpful": 7
+      },
+      {
+        "id": 9,
+        "name": "Sahana Menon",
+        "date": "29 Nov 2026",
+        "rating": 4,
+        "title": "A lovely everyday piece",
+        "body": "Nice shape and a very soft hand feel. The fit is a little loose through the shoulders, which I like.",
+        "fit": "Slightly roomy",
+        "colour": "Lilac check",
+        "helpful": 6
+      },
+      {
+        "id": 10,
+        "name": "Arjun Mehta",
+        "date": "26 Nov 2026",
+        "rating": 5,
+        "title": "Would recommend",
+        "body": "Good quality, easy fit and the delivery was quicker than expected. Already looking at another colour.",
+        "fit": "Just right",
+        "colour": "Cobalt blue",
+        "helpful": 8
+      },
+      {
+        "id": 11,
+        "name": "Ishita Rao",
+        "date": "22 Nov 2026",
+        "rating": 5,
+        "title": "A lovely relaxed fit",
+        "body": "The shoulders sit nicely and the fabric feels soft without being too light. It has been easy to dress up or down.",
+        "fit": "Relaxed",
+        "colour": "Butter check",
+        "helpful": 5,
+        "photo": "photo-1598554747436-c9293d6a588f"
+      },
+      {
+        "id": 12,
+        "name": "Neil D'Souza",
+        "date": "18 Nov 2026",
+        "rating": 4,
+        "title": "Comfortable all day",
+        "body": "Wore it through a full workday and dinner after. Comfortable, breathable and still looked neat at the end of the day.",
+        "fit": "Just right",
+        "colour": "Sea salt",
+        "helpful": 4
+      },
+      {
+        "id": 13,
+        "name": "Pooja Khanna",
+        "date": "14 Nov 2026",
+        "rating": 5,
+        "title": "Already planning another",
+        "body": "The colour is versatile and the shape is exactly the easy everyday fit I was looking for. Great little wardrobe staple.",
+        "fit": "Slightly roomy",
+        "colour": "Vintage cream",
+        "helpful": 3
+      }
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "sizeGuide": [
+      [
+        "XS",
+        "36 in",
+        "16 in",
+        "26 in"
+      ],
+      [
+        "S",
+        "38 in",
+        "16.5 in",
+        "27 in"
+      ],
+      [
+        "M",
+        "40 in",
+        "17 in",
+        "28 in"
+      ],
+      [
+        "L",
+        "42 in",
+        "18 in",
+        "29 in"
+      ],
+      [
+        "XL",
+        "44 in",
+        "19 in",
+        "30 in"
+      ],
+      [
+        "XXL",
+        "46 in",
+        "20 in",
+        "31 in"
+      ]
+    ]
+  },
+  "home": {
+    "testimonials": [
+      {
+        "quote": "The shirt feels considered without feeling like I tried too hard. It has become my Friday uniform.",
+        "name": "Aditi R."
+      },
+      {
+        "quote": "Finally, a relaxed fit that still looks sharp. The fabric is lovely and the colour is exactly as pictured.",
+        "name": "Rohan M."
+      },
+      {
+        "quote": "Bought one for a trip and ended up wearing it all weekend. Easy to style, easy to live in.",
+        "name": "Neha S."
+      }
+    ]
+  },
+  "account": {
+    "profile": {
+      "name": "Akshay Kumar",
+      "email": "akshay@example.com",
+      "phone": "+91 98765 43210",
+      "memberSince": 2026
+    },
+    "addresses": [
+      {
+        "label": "HOME",
+        "isDefault": true,
+        "name": "Akshay Kumar",
+        "line1": "12, 3rd Cross Road, Indiranagar",
+        "line2": "Bengaluru, Karnataka 560038",
+        "phone": "+91 98765 43210"
+      }
+    ],
+    "orders": [
+      {
+        "id": "LS-24091",
+        "date": "16 DEC 2026",
+        "items": "Sunday Oxford Shirt and Everyday Stripe Tee",
+        "itemCount": 2,
+        "total": 3780,
+        "status": "Delivered",
+        "imageClass": "order-thumb-one"
+      },
+      {
+        "id": "LS-24076",
+        "date": "10 DEC 2026",
+        "items": "Soft Launch Tee",
+        "itemCount": 1,
+        "total": 990,
+        "status": "On its way",
+        "imageClass": "order-thumb-two"
+      }
+    ],
+    "savedItems": [
+      {
+        "slug": "sunday-oxford",
+        "name": "Sunday Oxford Shirt",
+        "price": 1890,
+        "colour": "Cloud white",
+        "imageClass": "saved-photo-one"
+      },
+      {
+        "slug": "soft-launch-tee",
+        "name": "Soft Launch Tee",
+        "price": 990,
+        "colour": "Washed blue",
+        "imageClass": "saved-photo-two"
+      },
+      {
+        "slug": "after-hours",
+        "name": "After Hours Shirt",
+        "price": 2090,
+        "colour": "Deep blue",
+        "imageClass": "saved-photo-three"
+      }
+    ],
+    "conversations": [
+      {
+        "title": "Question about order LS-24091",
+        "date": "17 Dec 2026",
+        "message": "Your order has been delivered. We hope you love the fit.",
+        "status": "Resolved"
+      },
+      {
+        "title": "Size advice for Sunday Oxford",
+        "date": "14 Dec 2026",
+        "message": "Our team suggested size M for a relaxed feel.",
+        "status": "Resolved"
+      }
+    ],
+    "preferences": {
+      "size": "M",
+      "fit": "Relaxed",
+      "colours": "Neutrals",
+      "updates": "New drops and offers"
+    },
+    "customerCare": {
+      "email": "hello@lasutra.example",
+      "phone": "+91 98765 43210",
+      "hours": "Monday to Saturday",
+      "time": "10 AM to 6 PM IST",
+      "response": "Typical reply within one business day"
+    },
+    "faqs": [
+      {
+        "question": "How do I find my best fit?",
+        "answer": "Open the size guide on any product page. If you are between sizes, our customer care team can help you choose."
+      },
+      {
+        "question": "When will my order arrive?",
+        "answer": "Most orders are delivered in 3 to 5 working days. You can follow each parcel from Your orders."
+      },
+      {
+        "question": "Can I return or exchange something?",
+        "answer": "Eligible items can be returned or exchanged within 7 days of delivery, provided they are unworn and in their original condition."
+      },
+      {
+        "question": "How do I use a promo code?",
+        "answer": "Add your code in the promo field at checkout. You will see the discount reflected before placing your order."
+      }
+    ]
+  },
+  "admin": {
+    "demoCredentials": {
+      "email": "admin@lasutra.in",
+      "password": "LaSutra2026!"
+    },
+    "modules": {
+      "products": {
+        "title": "Products",
+        "subtitle": "Create, edit and publish the pieces in your collection.",
+        "create": "Add product",
+        "columns": [
+          "Product",
+          "SKU",
+          "Category",
+          "Price",
+          "Stock",
+          "Status"
+        ],
+        "filters": [
+          "All products",
+          "Active",
+          "Draft",
+          "Archived"
+        ],
+        "rows": [
+          {
+            "Product": "Sunday Oxford Shirt",
+            "SKU": "LS-SH-001",
+            "Category": "Men / Shirts",
+            "Price": "₹1,890",
+            "Stock": "48",
+            "Status": "Active"
+          },
+          {
+            "Product": "Soft Launch Tee",
+            "SKU": "LS-TS-014",
+            "Category": "Women / T-shirts",
+            "Price": "₹990",
+            "Stock": "7",
+            "Status": "Low stock"
+          },
+          {
+            "Product": "After Hours Shirt",
+            "SKU": "LS-SH-008",
+            "Category": "Men / Shirts",
+            "Price": "₹2,090",
+            "Stock": "32",
+            "Status": "Active"
+          },
+          {
+            "Product": "Easy Day Shirt",
+            "SKU": "LS-WM-018",
+            "Category": "Women / Shirts",
+            "Price": "₹1,490",
+            "Stock": "12",
+            "Status": "Draft"
+          },
+          {
+            "Product": "Everyday Stripe",
+            "SKU": "LS-SH-012",
+            "Category": "Women / Shirts",
+            "Price": "₹1,990",
+            "Stock": "0",
+            "Status": "Sold out"
+          }
+        ]
+      },
+      "categories": {
+        "title": "Categories",
+        "subtitle": "Keep the storefront organized around the way people shop.",
+        "create": "Add category",
+        "columns": [
+          "Category",
+          "Department",
+          "Products",
+          "URL",
+          "Status"
+        ],
+        "filters": [
+          "All categories",
+          "Active",
+          "Draft"
+        ],
+        "rows": [
+          {
+            "Category": "Shirts",
+            "Department": "All departments",
+            "Products": "8",
+            "URL": "/shirts",
+            "Status": "Active"
+          },
+          {
+            "Category": "T-shirts",
+            "Department": "Men, Women",
+            "Products": "5",
+            "URL": "/t-shirts",
+            "Status": "Active"
+          },
+          {
+            "Category": "Polos",
+            "Department": "Men",
+            "Products": "2",
+            "URL": "/polos",
+            "Status": "Active"
+          },
+          {
+            "Category": "Tops",
+            "Department": "Women",
+            "Products": "6",
+            "URL": "/women?category=tops",
+            "Status": "Active"
+          },
+          {
+            "Category": "Weekend edits",
+            "Department": "Women",
+            "Products": "0",
+            "URL": "/women/weekend",
+            "Status": "Draft"
+          }
+        ]
+      },
+      "inventory": {
+        "title": "Inventory",
+        "subtitle": "Keep popular fits in stock and spot low-stock styles early.",
+        "create": "Receive stock",
+        "columns": [
+          "Product",
+          "SKU",
+          "On hand",
+          "Reserved",
+          "Available",
+          "Status"
+        ],
+        "filters": [
+          "All stock",
+          "Healthy",
+          "Low stock",
+          "Sold out"
+        ],
+        "rows": [
+          {
+            "Product": "Sunday Oxford Shirt",
+            "SKU": "LS-SH-001",
+            "On": "48",
+            "Reserved": "6",
+            "Available": "42",
+            "Status": "Healthy"
+          },
+          {
+            "Product": "Soft Launch Tee",
+            "SKU": "LS-TS-014",
+            "On": "7",
+            "Reserved": "2",
+            "Available": "5",
+            "Status": "Low stock"
+          },
+          {
+            "Product": "After Hours Shirt",
+            "SKU": "LS-SH-008",
+            "On": "32",
+            "Reserved": "4",
+            "Available": "28",
+            "Status": "Healthy"
+          },
+          {
+            "Product": "Coastal Shirt",
+            "SKU": "LS-SH-020",
+            "On": "0",
+            "Reserved": "0",
+            "Available": "0",
+            "Status": "Sold out"
+          },
+          {
+            "Product": "Weekend Club Shirt",
+            "SKU": "LS-SH-022",
+            "On": "11",
+            "Reserved": "1",
+            "Available": "10",
+            "Status": "Low stock"
+          }
+        ]
+      },
+      "orders": {
+        "title": "Orders",
+        "subtitle": "Review, pack and follow every customer order from one place.",
+        "create": "Export orders",
+        "columns": [
+          "Order",
+          "Customer",
+          "Placed",
+          "Items",
+          "Total",
+          "Status"
+        ],
+        "filters": [
+          "All orders",
+          "To pack",
+          "In transit",
+          "Delivered",
+          "Returns"
+        ],
+        "rows": [
+          {
+            "Order": "LS-24091",
+            "Customer": "Mira Shah",
+            "Placed": "Today, 10:42",
+            "Items": "2 items",
+            "Total": "₹3,780",
+            "Status": "Ready to ship"
+          },
+          {
+            "Order": "LS-24090",
+            "Customer": "Arjun Mehta",
+            "Placed": "Today, 09:18",
+            "Items": "1 item",
+            "Total": "₹2,090",
+            "Status": "Picking"
+          },
+          {
+            "Order": "LS-24089",
+            "Customer": "Tara Nair",
+            "Placed": "Yesterday",
+            "Items": "2 items",
+            "Total": "₹1,980",
+            "Status": "Payment review"
+          },
+          {
+            "Order": "LS-24088",
+            "Customer": "Kabir Rao",
+            "Placed": "Yesterday",
+            "Items": "1 item",
+            "Total": "₹1,990",
+            "Status": "Delivered"
+          },
+          {
+            "Order": "LS-24087",
+            "Customer": "Nisha Iyer",
+            "Placed": "18 Dec",
+            "Items": "3 items",
+            "Total": "₹4,870",
+            "Status": "In transit"
+          }
+        ]
+      },
+      "customers": {
+        "title": "Customers",
+        "subtitle": "Understand your community and make every interaction feel personal.",
+        "create": "Add customer",
+        "columns": [
+          "Customer",
+          "Email",
+          "Orders",
+          "Lifetime value",
+          "Last seen",
+          "Segment"
+        ],
+        "filters": [
+          "All customers",
+          "New",
+          "Returning",
+          "VIP"
+        ],
+        "rows": [
+          {
+            "Customer": "Mira Shah",
+            "Email": "mira.shah@example.com",
+            "Orders": "8",
+            "Value": "₹18,420",
+            "Seen": "Today",
+            "Segment": "VIP"
+          },
+          {
+            "Customer": "Arjun Mehta",
+            "Email": "arjun.m@example.com",
+            "Orders": "3",
+            "Value": "₹6,270",
+            "Seen": "Today",
+            "Segment": "Returning"
+          },
+          {
+            "Customer": "Tara Nair",
+            "Email": "tara.nair@example.com",
+            "Orders": "1",
+            "Value": "₹1,980",
+            "Seen": "Yesterday",
+            "Segment": "New"
+          },
+          {
+            "Customer": "Kabir Rao",
+            "Email": "kabir.rao@example.com",
+            "Orders": "5",
+            "Value": "₹12,850",
+            "Seen": "Yesterday",
+            "Segment": "Returning"
+          }
+        ]
+      },
+      "promotions": {
+        "title": "Promotions",
+        "subtitle": "Plan offers, discount codes and launch moments for your next drop.",
+        "create": "Create promotion",
+        "columns": [
+          "Promotion",
+          "Code",
+          "Offer",
+          "Redemptions",
+          "Ends",
+          "Status"
+        ],
+        "filters": [
+          "All promotions",
+          "Live",
+          "Scheduled",
+          "Ended"
+        ],
+        "rows": [
+          {
+            "Promotion": "First order energy",
+            "Code": "HELLO10",
+            "Offer": "10% off",
+            "Redemptions": "128",
+            "Ends": "31 Dec",
+            "Status": "Live"
+          },
+          {
+            "Promotion": "Weekend wardrobe",
+            "Code": "WEEKEND15",
+            "Offer": "15% off",
+            "Redemptions": "62",
+            "Ends": "22 Dec",
+            "Status": "Live"
+          },
+          {
+            "Promotion": "New year preview",
+            "Code": "FRESH26",
+            "Offer": "Free shipping",
+            "Redemptions": "-",
+            "Ends": "01 Jan",
+            "Status": "Scheduled"
+          },
+          {
+            "Promotion": "Tee time",
+            "Code": "TEE20",
+            "Offer": "20% off tees",
+            "Redemptions": "241",
+            "Ends": "15 Dec",
+            "Status": "Ended"
+          }
+        ]
+      },
+      "content": {
+        "title": "Store content",
+        "subtitle": "Shape the storefront story: homepage banners, edits and editorial blocks.",
+        "create": "Add content block",
+        "columns": [
+          "Content block",
+          "Placement",
+          "Updated",
+          "Owner",
+          "Status"
+        ],
+        "filters": [
+          "All content",
+          "Published",
+          "Draft",
+          "Scheduled"
+        ],
+        "rows": [
+          {
+            "Content": "Hero · The shirt era is yours",
+            "Placement": "Homepage / Hero",
+            "Updated": "Today, 09:10",
+            "Owner": "Akshay",
+            "Status": "Published"
+          },
+          {
+            "Content": "Soft on skin campaign",
+            "Placement": "Homepage / Feature",
+            "Updated": "18 Dec",
+            "Owner": "Rhea",
+            "Status": "Published"
+          },
+          {
+            "Content": "Holiday delivery note",
+            "Placement": "Announcement bar",
+            "Updated": "17 Dec",
+            "Owner": "Akshay",
+            "Status": "Scheduled"
+          },
+          {
+            "Content": "January lookbook",
+            "Placement": "Editorial",
+            "Updated": "16 Dec",
+            "Owner": "Maya",
+            "Status": "Draft"
+          }
+        ]
+      },
+      "analytics": {
+        "title": "Analytics",
+        "subtitle": "A clear read on what is selling, what is landing and what to try next.",
+        "create": "Download report",
+        "columns": [
+          "Channel",
+          "Sessions",
+          "Conversion",
+          "Orders",
+          "Revenue",
+          "Change"
+        ],
+        "filters": [
+          "Today",
+          "7 days",
+          "30 days",
+          "90 days"
+        ],
+        "rows": [
+          {
+            "Channel": "Direct",
+            "Sessions": "8,241",
+            "Conversion": "2.8%",
+            "Orders": "142",
+            "Revenue": "₹2,47,560",
+            "Change": "+18.2%"
+          },
+          {
+            "Channel": "Instagram",
+            "Sessions": "5,106",
+            "Conversion": "2.1%",
+            "Orders": "74",
+            "Revenue": "₹1,28,420",
+            "Change": "+25.4%"
+          },
+          {
+            "Channel": "Search",
+            "Sessions": "3,772",
+            "Conversion": "1.5%",
+            "Orders": "48",
+            "Revenue": "₹82,190",
+            "Change": "+7.6%"
+          },
+          {
+            "Channel": "Email",
+            "Sessions": "1,301",
+            "Conversion": "3.4%",
+            "Orders": "22",
+            "Revenue": "₹24,480",
+            "Change": "+11.1%"
+          }
+        ]
+      },
+      "support": {
+        "title": "Customer care",
+        "subtitle": "Keep track of questions, returns and the little moments that build trust.",
+        "create": "New query",
+        "columns": [
+          "Query",
+          "Customer",
+          "Topic",
+          "Received",
+          "Priority",
+          "Status"
+        ],
+        "filters": [
+          "All queries",
+          "Open",
+          "Waiting on us",
+          "Resolved"
+        ],
+        "rows": [
+          {
+            "Query": "Can I change my delivery address?",
+            "Customer": "Mira Shah",
+            "Topic": "Order update",
+            "Received": "12 min ago",
+            "Priority": "Normal",
+            "Status": "Open"
+          },
+          {
+            "Query": "Need help picking my fit",
+            "Customer": "Aditi Sen",
+            "Topic": "Sizing",
+            "Received": "1 hour ago",
+            "Priority": "High",
+            "Status": "Waiting on us"
+          },
+          {
+            "Query": "Return for order LS-24071",
+            "Customer": "Karan Gill",
+            "Topic": "Returns",
+            "Received": "Today",
+            "Priority": "Normal",
+            "Status": "Open"
+          },
+          {
+            "Query": "Where is my parcel?",
+            "Customer": "Nikhil Das",
+            "Topic": "Delivery",
+            "Received": "Yesterday",
+            "Priority": "Low",
+            "Status": "Resolved"
+          }
+        ]
+      },
+      "team": {
+        "title": "Team access",
+        "subtitle": "Give the right people access to the right parts of your workspace.",
+        "create": "Invite teammate",
+        "columns": [
+          "Name",
+          "Email",
+          "Role",
+          "Last active",
+          "Access"
+        ],
+        "filters": [
+          "All teammates",
+          "Owner",
+          "Admin",
+          "Editor",
+          "Support"
+        ],
+        "rows": [
+          {
+            "Name": "Akshay",
+            "Email": "akshay@lasutra.in",
+            "Role": "Owner",
+            "Active": "Now",
+            "Access": "Full access"
+          },
+          {
+            "Name": "Rhea Kapoor",
+            "Email": "rhea@lasutra.in",
+            "Role": "Store admin",
+            "Active": "Today",
+            "Access": "Products, orders"
+          },
+          {
+            "Name": "Maya Joshi",
+            "Email": "maya@lasutra.in",
+            "Role": "Content editor",
+            "Active": "Yesterday",
+            "Access": "Content, products"
+          },
+          {
+            "Name": "Dev Patel",
+            "Email": "dev@lasutra.in",
+            "Role": "Customer care",
+            "Active": "18 Dec",
+            "Access": "Customers, support"
+          }
+        ]
+      },
+      "settings": {
+        "title": "Settings",
+        "subtitle": "Set the details that keep your storefront and team running smoothly.",
+        "create": "Save settings",
+        "columns": [
+          "Setting",
+          "Current value",
+          "Area",
+          "Status"
+        ],
+        "filters": [
+          "Store profile",
+          "Checkout",
+          "Shipping",
+          "Notifications"
+        ],
+        "rows": [
+          {
+            "Setting": "Store name",
+            "Value": "La Sutra Studio",
+            "Area": "Store profile",
+            "Status": "Configured"
+          },
+          {
+            "Setting": "Currency",
+            "Value": "INR (₹)",
+            "Area": "Checkout",
+            "Status": "Configured"
+          },
+          {
+            "Setting": "Free shipping threshold",
+            "Value": "₹2,500",
+            "Area": "Shipping",
+            "Status": "Configured"
+          },
+          {
+            "Setting": "12-hour delivery area",
+            "Value": "Bengaluru pilot",
+            "Area": "Shipping",
+            "Status": "Demo only"
+          }
+        ]
+      },
+      "shipping": {
+        "title": "Fulfillment",
+        "subtitle": "Pick, pack and get every order moving on time.",
+        "create": "Create dispatch batch",
+        "columns": [
+          "Batch",
+          "Orders",
+          "Courier",
+          "Pickup window",
+          "Owner",
+          "Status"
+        ],
+        "filters": [
+          "All batches",
+          "Ready",
+          "Picked up",
+          "In transit"
+        ],
+        "rows": [
+          {
+            "Batch": "B-1208-AM",
+            "Orders": "8 orders",
+            "Courier": "Blue Dart",
+            "Window": "Today · 12-2 PM",
+            "Owner": "Rhea",
+            "Status": "Ready to ship"
+          },
+          {
+            "Batch": "B-1207-PM",
+            "Orders": "14 orders",
+            "Courier": "Delhivery",
+            "Window": "Today · 2-4 PM",
+            "Owner": "Dev",
+            "Status": "Picking"
+          },
+          {
+            "Batch": "B-1206-EVE",
+            "Orders": "11 orders",
+            "Courier": "Shiprocket",
+            "Window": "Yesterday · 5 PM",
+            "Owner": "Rhea",
+            "Status": "In transit"
+          }
+        ]
+      },
+      "returns": {
+        "title": "Returns & refunds",
+        "subtitle": "Make exchanges and refunds clear, quick and customer-friendly.",
+        "create": "Start a return",
+        "columns": [
+          "Request",
+          "Order",
+          "Customer",
+          "Reason",
+          "Requested",
+          "Status"
+        ],
+        "filters": [
+          "All requests",
+          "Needs review",
+          "Exchange",
+          "Refunded"
+        ],
+        "rows": [
+          {
+            "Request": "RT-0081",
+            "Order": "LS-24071",
+            "Customer": "Karan Gill",
+            "Reason": "Size felt too snug",
+            "Requested": "Today, 11:08",
+            "Status": "Needs review"
+          },
+          {
+            "Request": "RT-0080",
+            "Order": "LS-24064",
+            "Customer": "Tina Bose",
+            "Reason": "Exchange for another size",
+            "Requested": "Yesterday",
+            "Status": "Exchange"
+          },
+          {
+            "Request": "RT-0079",
+            "Order": "LS-24052",
+            "Customer": "Neil Roy",
+            "Reason": "Changed my mind",
+            "Requested": "17 Dec",
+            "Status": "Refunded"
+          }
+        ]
+      },
+      "reviews": {
+        "title": "Reviews & feedback",
+        "subtitle": "Listen to what customers love and where their fit could be better.",
+        "create": "Moderate reviews",
+        "columns": [
+          "Review",
+          "Customer",
+          "Product",
+          "Rating",
+          "Received",
+          "Status"
+        ],
+        "filters": [
+          "All reviews",
+          "Needs review",
+          "Published",
+          "Flagged"
+        ],
+        "rows": [
+          {
+            "Review": "“The fabric feels so good.”",
+            "Customer": "Mira Shah",
+            "Product": "Sunday Oxford",
+            "Rating": "★★★★★",
+            "Received": "Today",
+            "Status": "Published"
+          },
+          {
+            "Review": "“Finally a tee that fits right.”",
+            "Customer": "Aditi Sen",
+            "Product": "Soft Launch Tee",
+            "Rating": "★★★★★",
+            "Received": "Today",
+            "Status": "Needs review"
+          },
+          {
+            "Review": "“Love the colour, sizing runs large.”",
+            "Customer": "Karan Gill",
+            "Product": "After Hours",
+            "Rating": "★★★★☆",
+            "Received": "Yesterday",
+            "Status": "Published"
+          }
+        ]
+      },
+      "media": {
+        "title": "Media library",
+        "subtitle": "Keep product photography, campaign artwork and brand assets organized.",
+        "create": "Upload asset",
+        "columns": [
+          "Asset",
+          "Type",
+          "Used in",
+          "Updated",
+          "Owner",
+          "Status"
+        ],
+        "filters": [
+          "All assets",
+          "Product images",
+          "Campaigns",
+          "Brand kit"
+        ],
+        "rows": [
+          {
+            "Asset": "Sunday Oxford · front",
+            "Type": "Product image",
+            "Used": "PDP, collection",
+            "Updated": "Today",
+            "Owner": "Maya",
+            "Status": "Published"
+          },
+          {
+            "Asset": "Shirt era hero · desktop",
+            "Type": "Campaign image",
+            "Used": "Homepage hero",
+            "Updated": "18 Dec",
+            "Owner": "Akshay",
+            "Status": "Published"
+          },
+          {
+            "Asset": "La Sutra wordmark · lilac",
+            "Type": "Brand asset",
+            "Used": "Brand kit",
+            "Updated": "16 Dec",
+            "Owner": "Maya",
+            "Status": "Approved"
+          }
+        ]
+      },
+      "reports": {
+        "title": "Reports",
+        "subtitle": "Build a useful snapshot for your next planning session.",
+        "create": "Create report",
+        "columns": [
+          "Report",
+          "Area",
+          "Period",
+          "Last run",
+          "Owner",
+          "Status"
+        ],
+        "filters": [
+          "All reports",
+          "Sales",
+          "Products",
+          "Customers"
+        ],
+        "rows": [
+          {
+            "Report": "Weekly trading snapshot",
+            "Area": "Sales",
+            "Period": "Last 7 days",
+            "Run": "Today, 08:30",
+            "Owner": "Akshay",
+            "Status": "Ready"
+          },
+          {
+            "Report": "Best and slowest styles",
+            "Area": "Products",
+            "Period": "Last 30 days",
+            "Run": "Yesterday",
+            "Owner": "Rhea",
+            "Status": "Ready"
+          },
+          {
+            "Report": "Customer repeat rate",
+            "Area": "Customers",
+            "Period": "Last 90 days",
+            "Run": "18 Dec",
+            "Owner": "Akshay",
+            "Status": "Scheduled"
+          }
+        ]
+      }
+    },
+    "overview": {
+      "metrics": [
+        {
+          "label": "Gross sales",
+          "value": "₹4,82,650",
+          "change": "18.6%",
+          "up": true,
+          "tint": "lavender"
+        },
+        {
+          "label": "Orders",
+          "value": "286",
+          "change": "12.4%",
+          "up": true,
+          "tint": "lime"
+        },
+        {
+          "label": "Store visits",
+          "value": "18,420",
+          "change": "8.2%",
+          "up": true,
+          "tint": "peach"
+        },
+        {
+          "label": "Low stock styles",
+          "value": "12",
+          "change": "Needs a look",
+          "up": false,
+          "tint": "blue"
+        }
+      ],
+      "orders": [
+        {
+          "id": "LS-24091",
+          "customer": "Mira Shah",
+          "items": "Sunday Oxford + 1",
+          "amount": "₹3,780",
+          "status": "Ready to ship",
+          "tone": "green"
+        },
+        {
+          "id": "LS-24090",
+          "customer": "Arjun Mehta",
+          "items": "After Hours Shirt",
+          "amount": "₹2,090",
+          "status": "Picking",
+          "tone": "purple"
+        },
+        {
+          "id": "LS-24089",
+          "customer": "Tara Nair",
+          "items": "Soft Launch Tee × 2",
+          "amount": "₹1,980",
+          "status": "Payment review",
+          "tone": "orange"
+        },
+        {
+          "id": "LS-24088",
+          "customer": "Kabir Rao",
+          "items": "Everyday Stripe",
+          "amount": "₹1,990",
+          "status": "Delivered",
+          "tone": "gray"
+        }
+      ],
+      "bars": [
+        35,
+        43,
+        39,
+        57,
+        49,
+        68,
+        55,
+        74,
+        63,
+        86,
+        72,
+        92,
+        65,
+        78,
+        59,
+        84,
+        69,
+        100,
+        76,
+        89,
+        70,
+        97,
+        82,
+        93
+      ],
+      "salesTotal": "₹4,82,650",
+      "salesChange": "18.6%",
+      "chartLabels": [
+        "M",
+        "T",
+        "W",
+        "T",
+        "F",
+        "S",
+        "S"
+      ],
+      "tasks": [
+        {
+          "href": "/admin/orders",
+          "tone": "violet",
+          "title": "Orders to pack",
+          "detail": "8 orders are waiting"
+        },
+        {
+          "href": "/admin/inventory",
+          "tone": "orange",
+          "title": "Low stock alert",
+          "detail": "12 styles are running low"
+        },
+        {
+          "href": "/admin/support",
+          "tone": "blue",
+          "title": "Customer messages",
+          "detail": "3 need a reply"
+        },
+        {
+          "href": "/admin/products",
+          "tone": "green",
+          "title": "Draft products",
+          "detail": "5 pieces need a final check"
+        }
+      ],
+      "badges": {
+        "orders": 8,
+        "support": 3
+      }
+    },
+    "owner": {
+      "name": "Akshay",
+      "role": "Owner · Admin"
+    }
+  },
+  "about": {
+    "navigation": [
+      {
+        "label": "Our story",
+        "href": "/about/story"
+      },
+      {
+        "label": "How we make it",
+        "href": "/about/how-we-make-it"
+      },
+      {
+        "label": "The latest",
+        "href": "/about/latest"
+      },
+      {
+        "label": "La Sutra journal",
+        "href": "/about/journal"
+      }
+    ],
+    "pages": [
+      {
+        "number": "01",
+        "label": "OUR STORY",
+        "title": "Clothes for being you.",
+        "copy": "Why we started, what we care about and the everyday life behind La Sutra.",
+        "href": "/about/story"
+      },
+      {
+        "number": "02",
+        "label": "HOW WE MAKE IT",
+        "title": "Thought through, made with care.",
+        "copy": "A closer look at the fabrics, fits and people behind each piece.",
+        "href": "/about/how-we-make-it"
+      },
+      {
+        "number": "03",
+        "label": "THE LATEST",
+        "title": "Fresh from the studio.",
+        "copy": "New arrivals, current favourites and what we are working on next.",
+        "href": "/about/latest"
+      },
+      {
+        "number": "04",
+        "label": "LA SUTRA JOURNAL",
+        "title": "A little something to read.",
+        "copy": "Style notes, care tips and stories from the everyday wardrobe.",
+        "href": "/about/journal"
+      }
+    ],
+    "steps": [
+      {
+        "num": "01",
+        "title": "Start with the feel",
+        "text": "We choose fabrics for comfort, movement and the way they settle into your everyday wardrobe."
+      },
+      {
+        "num": "02",
+        "title": "Get the fit right",
+        "text": "We keep trying, adjusting and wearing each shape until it feels easy to reach for."
+      },
+      {
+        "num": "03",
+        "title": "Make it with care",
+        "text": "Our collections are designed here and made with care in India, with attention to the details you notice."
+      }
+    ],
+    "latest": [
+      {
+        "label": "FROM THE STUDIO",
+        "title": "Easy shirts for right now",
+        "text": "Familiar fits, thoughtful colours and a few pieces we keep reaching for.",
+        "href": "/men?category=shirts",
+        "link": "Shop men's shirts"
+      },
+      {
+        "label": "IN THE ROTATION",
+        "title": "The everyday favourites",
+        "text": "Soft tees, relaxed shirts and reliable layers made to be worn often.",
+        "href": "/shop",
+        "link": "Shop best-loved fits"
+      },
+      {
+        "label": "MADE TO WEAR OFTEN",
+        "title": "A good fit makes the day",
+        "text": "Find the pieces, colours and proportions that feel like you.",
+        "href": "/women",
+        "link": "Explore the collection"
+      }
+    ],
+    "journal": [
+      {
+        "category": "STYLE NOTES",
+        "title": "Three ways to wear the shirt you already love",
+        "time": "4 min read",
+        "text": "A quick outfit reset using pieces already in your wardrobe."
+      },
+      {
+        "category": "CARE GUIDE",
+        "title": "Keep your favourite cotton feeling good",
+        "time": "3 min read",
+        "text": "Simple wash-day habits that help your everyday pieces last."
+      },
+      {
+        "category": "THE EVERYDAY",
+        "title": "Getting dressed without overthinking it",
+        "time": "5 min read",
+        "text": "A small outfit formula for busy mornings and plans after work."
+      },
+      {
+        "category": "FIT NOTES",
+        "title": "Relaxed, boxy or classic: find your kind of fit",
+        "time": "4 min read",
+        "text": "A plain-language guide to choosing the shape that feels like you."
+      }
+    ]
+  }
+}

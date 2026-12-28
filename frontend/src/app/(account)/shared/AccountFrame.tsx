@@ -1,0 +1,9 @@
+"use client";
+import styles from "../account/account.module.css";
+import type {ReactNode} from "react";
+import Link from "next/link";
+import {usePathname} from "next/navigation";
+import {mockData} from "@/data/mockData";
+import {UserRound,PackageCheck,Heart,MapPin,LifeBuoy,MessageCircle,Headset,ArrowUpRight} from "lucide-react";
+const links=[["Your preferences","/account/preferences",UserRound],["Your orders","/account/orders",PackageCheck],["Saved for later","/account/saved",Heart],["Addresses & details","/account/addresses",MapPin],["Help centre","/account/help",LifeBuoy],["My queries","/account/queries",MessageCircle],["Customer care","/account/customer-care",Headset]] as const;
+export default function AccountFrame({title,description,children}:{title:string;description:string;children:ReactNode}){const path=usePathname();const profile=mockData.account.profile;return <div className={styles.scope}><section className="account-area"><div className="account-intro-topline"><span>LA SUTRA <i>·</i> YOUR ACCOUNT</span><Link href="/">Continue shopping <ArrowUpRight size={15}/></Link></div><div className="account-heading"><div><span className="kicker dark-kicker">YOUR SPACE</span><h1>{title}</h1><p>{description}</p></div><div className="account-user-chip"><span className="account-sidebar-avatar">A</span><span><b>{profile.name}</b><small>Member since {profile.memberSince}</small></span></div></div><nav className="account-tabs" aria-label="Account pages">{links.map(([label,href,Icon])=><Link key={href} href={href} aria-current={path===href?"page":undefined} className={path===href?"account-tab-active":""}><Icon size={16}/><span>{label}</span></Link>)}</nav><section className="account-content">{children}</section></section></div>}

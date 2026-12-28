@@ -1,0 +1,3 @@
+import {ChevronRight, ShoppingBag} from "lucide-react";
+import Link from "next/link";import {Header,Footer} from "@/app/(app)/shared/components/Header";
+export default function Bag(){return <main><Header/><section className="empty-bag"><span className="kicker dark-kicker">THE BAG CHECK</span><div className="bag-emoji"><ShoppingBag size={38} strokeWidth={1.5}/></div><h1>Your bag is<br/><em>empty.</em></h1><p>Explore the collection and find a piece for your everyday rotation.</p><Link className="cta cta-dark" href="/shop">Explore the collection <span><ChevronRight size={16}/></span></Link><small>Demo note: bag items are not saved yet.</small></section><Footer/></main>}
